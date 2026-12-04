@@ -2,6 +2,8 @@
 
 React + Vite weather app using the OpenWeatherMap current weather API.
 
+Author: Travis Eweka (101583426)
+
 Live: https://travis-bug-101583426-comp3123-labte.vercel.app
 
 ## API
